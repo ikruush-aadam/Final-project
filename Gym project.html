@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>training Studio</title>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="Gym project.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+           <div class="hambergur">
+           
+           <i class="fa-solid fa-bars-staggered" data-visible="true"></i>
+            <i class="fa-regular fa-x" data-visible="false"></i>
+          </div>
+            
+            <nav class="menus-link ">
+               <h1>Training <span>Studio</span></h1>
+              <ul>
+                <li><a href=""><span>Home</span></a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Classes</a></li>
+                <li><a href="">Schedules</a></li>
+                <li><a href="">Contact</a></li>
+                
+              </ul>
+               <div class="btn">
+               <a href="#">SIGN UP</a>
+                 </div>
+                 
+            </nav>
+           
+             <nav class="mobile-menu" data-visible="false">
+                <div class="navigation">
+               <h1>Training <span>Studio</span></h1>
+              <ul class="menu">
+                <li><a href=""><span>Home</span></a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Classes</a></li>
+                <li><a href="">Schedules</a></li>
+                <li><a href="">Contact</a></li>
+                <!-- <li  class="btn"><a href="#">Sign Up</a></li> -->
+              </ul>
+               <div class="btn">
+               <a href="#">SIGN UP</a>
+                 </div>
+                  <!-- <button class="btn">Sign Up</button> -->
+            </nav>
+           </div>
+            
+        </div>
+    </header>
+
+    <script>
+        const hamburger = document.querySelector('.hambergur');
+        const mobileMenu = document.querySelector(".mobile-menu");
+        const icons = document.querySelectorAll("i");
+
+        hamburger.addEventListener("click", function (event) {
+            const isVisible = mobileMenu.getAttribute('data-visible');
+            if (isVisible == "true") {
+                // qari hiding
+                mobileMenu.setAttribute('data-visible', "false");
+                icons[0].setAttribute('data-visible', "true");
+                icons[1].setAttribute('data-visible', "false");
+            } else if (isVisible == "false") {
+                // soo bandhig showing
+                mobileMenu.setAttribute('data-visible', "true");
+                icons[0].setAttribute('data-visible', "false");
+                icons[1].setAttribute('data-visible', "true");
+            }
+        });
+
+
+    </script>
+
+     <section class=" hero-section ">
+        <div class="container">
+
+        <div class="hero">
+            <h3>WORK HARDER, GET STRONGER</h3>
+
+            <h1>
+                EASY WITH OUR <span>GYM</span>
+            </h1>
+
+            <button>BECOME A MEMBER</button>
+
+            <!-- <video src="https://www.pexels.com/download/video/6389051/" controls autoplay></video> -->
+        </div>
+        </div>
+     </section>
+
+    <section class="section2">
+
+    <div class="container">
+
+        <div class="choose">
+
+            <h2>Choose <span>Program</span></h2>
+
+            <span class="wave">
+                ~~~
+            </span>
+
+            <p>
+                Training Studio is free CSS template for gyms and fitness<br>
+                centers. You are allowed to use this layout for your business<br>
+                website.
+            </p>
+
+        </div>
+
+        <div class="program-container">
+
+            
+
+            <div class="program-box">
+
+                <div class="icon">
+                    <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/features-first-icon.png" alt="">
+
+                    <a href="#">DISCOVER MORE</a>
+                </div>
+
+                <div class="content">
+
+                    <h2>Advanced Muscle Course</h2>
+
+                    <p>
+                        You may want to browse through Digital<br>
+                        Marketing or Corporate HTML CSS templates<br>
+                        on our website.
+                    </p>
+
+                    
+
+                </div>
+
+            </div>
+
+           
+
+            <div class="program-box">
+
+                <div class="icon">
+                    <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/features-first-icon.png" alt="">
+
+                    <a href="#">DISCOVER MORE</a>
+                </div>
+
+                <div class="content">
+
+                    <h2>Advanced Muscle Course</h2>
+
+                    <p>
+                        You may want to browse through Digital<br>
+                        Marketing or Corporate HTML CSS templates<br>
+                        on our website.
+                    </p>
+
+                </div>
+
+            </div>
+
+            
+
+            <div class="program-box">
+
+                <div class="icon">
+                    <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/features-first-icon.png" alt="">
+
+                    <a href="#">DISCOVER MORE</a>
+                </div>
+
+                <div class="content">
+
+                    <h2>Advanced Muscle Course</h2>
+
+                    <p>
+                        You may want to browse through Digital<br>
+                        Marketing or Corporate HTML CSS templates<br>
+                        on our website.
+                    </p>
+
+                </div>
+
+            </div>
+
+            
+            <div class="program-box">
+
+                <div class="icon">
+                    <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/features-first-icon.png" alt="">
+
+                    <a href="#">DISCOVER MORE</a>
+                </div>
+
+                <div class="content">
+
+                    <h2>Advanced Muscle Course</h2>
+
+                    <p>
+                        You may want to browse through Digital<br>
+                        Marketing or Corporate HTML CSS templates<br>
+                        on our website.
+                    </p>
+
+                </div>
+
+            </div>
+
+            
+
+            <div class="program-box">
+
+                <div class="icon">
+                    <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/features-first-icon.png" alt="">
+
+                    <a href="#">DISCOVER MORE</a>
+                </div>
+
+                <div class="content">
+
+                    <h2>Advanced Muscle Course</h2>
+
+                    <p>
+                        You may want to browse through Digital<br>
+                        Marketing or Corporate HTML CSS templates<br>
+                        on our website.
+                    </p>
+
+                </div>
+
+            </div>
+
+            
+
+            <div class="program-box">
+
+                <div class="icon">
+                    <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/features-first-icon.png" alt="">
+
+                    <a href="#">DISCOVER MORE</a>
+                </div>
+
+                <div class="content">
+
+                    <h2>Advanced Muscle Course</h2>
+
+                    <p>
+                        You may want to browse through Digital<br>
+                        Marketing or Corporate HTML CSS templates<br>
+                        on our website.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="call-to-action">
+
+    <div class="action">
+
+        <h1>
+            Don't <span>think</span>, begin <span>today</span>!
+        </h1>
+
+        <p>
+            Ut consectetur, metus sit amet aliquet placerat, enim est ultricies ligula,
+            sit amet dapibus odio <br>
+            augue eget libero. Morbi tempus mauris a nisi luctus imperdiet.
+            Become a member
+        </p>
+
+        <button>BECOME A MEMBER</button>
+
+    </div>
+
+</section>
+
+  <section class="section3">
+
+    <div class="container">
+
+        <div class="choose2">
+
+            <h2>Our <span>Classes</span></h2>
+
+            <span class="wave">
+                ~~~
+            </span>
+
+            <p>
+                Nunc urna sem, laoreet ut metus id, aliquet consequat magna.<br>
+                Sed viverra ipsum dolor, ultricies fermentum massa consequat<br>
+                eu.
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+ <section class="section-side">
+
+    <div class="container">
+
+        <div class="side-link">
+
+            <div class="side-left">
+
+                <div class="side-item" onclick="showTab('side1')">
+
+                    <div class="icon">
+                        <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/tabs-first-icon.png">
+
+                        <span>Class</span>
+                    </div>
+
+                    <a href="javascript:void(0)">First Training</a>
+
+                </div>
+
+                <div class="side-item" onclick="showTab('side2')">
+
+                    <div class="icon">
+                        <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/tabs-first-icon.png">
+
+                        <span>Class</span>
+                    </div>
+
+                    <a href="javascript:void(0)">Second Training</a>
+
+                </div>
+
+                <div class="side-item" onclick="showTab('side3')">
+
+                    <div class="icon">
+                        <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/tabs-first-icon.png">
+
+                        <span>Class</span>
+                    </div>
+
+                    <a href="javascript:void(0)">third Training</a>
+
+                </div>
+
+                <div class="side-item" onclick="showTab('side4')">
+
+                    <div class="icon">
+                        <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/tabs-first-icon.png">
+
+                        <span>Class</span>
+                    </div>
+
+                    <a href="javascript:void(0)">Fourth Training</a>
+
+                </div>
+
+                <button>VIEW ALL SCHEDULE</button>
+
+            </div>
+
+            
+            <div class="right-side">
+            <div class="side-right active" id="side1">
+
+                <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/training-image-01.jpg">
+
+                <h2>First Training Class</h2>
+
+                <p>
+                    Phasellus convallis mauris sed elementum vulputate. Donec posuere leo sed dui <br> eleifend hendrerit. Sed suscipit suscipit erat, sed vehicula ligula. Aliquam ut sem <br> fermentum sem tincidunt lacinia gravida aliquam nunc. Morbi quis erat imperdiet,<br>molestie nunc ut, accumsan diam.
+                </p>
+
+                <button>VIEW SCHEDULE</button>
+
+            </div>
+
+            <div class="side-right" id="side2">
+
+                <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/training-image-02.jpg">
+
+                <h2>Second Training Class</h2>
+
+                <p>
+                    Integer dapibus, est vel dapibus mattis, sem mauris luctus leo, ac pulvinar quam <br> tortor a velit. Praesent ultrices erat ante, in ultricies augue ultricies faucibus. Nam <br> tellus nibh, ullamcorper at mattis non, rhoncus sed massa. Cras quis pulvinar eros.<br> Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.
+                </p>
+
+                <button>VIEW SCHEDULE</button>
+
+            </div>
+
+            <div class="side-right" id="side3">
+
+                <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/training-image-03.jpg">
+
+                <h2>Third Training Class</h2>
+
+                <p>
+                    Fusce laoreet malesuada rhoncus. Donec ultricies diam tortor, id auctor neque <br> posuere sit amet. Aliquam pharetra, augue vel cursus porta, nisi tortor vulputate <br> sapien, id scelerisque felis magna id felis. Proin neque metus, pellentesque<br> pharetra semper vel, accumsan a neque.
+                </p>
+
+                <button>VIEW SCHEDULE</button>
+
+            </div>
+
+            <div class="side-right" id="side4">
+                <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/training-image-04.jpg">
+                <h2>Fourth Training Class</h2>
+                <p>
+                   Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac <br> turpis egestas. Aenean ultrices elementum odio ac tempus. Etiam eleifend orci <br> lectus, eget venenatis ipsum commodo et.
+                </p>
+                <button>VIEW SCHEDULE</button>
+            </div>
+        </div>
+
+    </div>
+    </div>
+</section>
+
+
+
+<script>
+
+function showTab(id){
+
+    let tabs = document.querySelectorAll('.side-right');
+
+    tabs.forEach(tab => tab.classList.remove('active'));
+
+    document.getElementById(id).classList.add('active');
+
+}
+
+</script>
+
+<section class="section-table">
+
+    <div class="section3">
+
+        <div class="container">
+
+            <div class="choose2" id="choose-class">
+
+                <h2>Classes <span> Schedule</span></h2>
+
+                <span class="wave">
+                    ~~~
+                </span>
+
+                <div class="pragraph">
+
+                    <p>
+                        Nunc urna sem, laoreet ut metus id, aliquet consequat magna.<br>
+                        Sed viverra ipsum dolor, ultricies fermentum massa consequat<br>
+                        eu.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="days">
+
+                <a onclick="showTable('table1')">Monday</a>
+
+                <span>/</span>
+
+                <a onclick="showTable('table2')">Tuesday</a>
+
+                <span>/</span>
+
+                <a onclick="showTable('table3')">Wednesday</a>
+
+                <span>/</span>
+
+                <a onclick="showTable('table4')">Thursday</a>
+
+                <span>/</span>
+
+                <a onclick="showTable('table5')">Friday</a>
+
+            </div>
+            </div>
+            </div>
+
+            <div class="container">
+
+              <div class="table-wrapper">
+                <table id="table1" class="table-section active" border>
+
+                    <tr>
+                        <th>Fitness Class</th>
+                        <th>10:00AM - 11:30AM</th>
+                        <th></th>
+                        <th>William G. Stewart</th>
+                    </tr>
+
+                    <tr>
+                        <td>Muscle Training</td>
+                        <td></td>
+                        <td></td>
+                        <td>Paul D. Newman</td>
+                    </tr>
+
+                    <tr>
+                        <td>Body Building</td>
+                        <td></td>
+                        <td>2:00PM - 3:30PM</td>
+                        <td>Boyd C. Harris</td>
+                    </tr>
+
+                    <tr>
+                        <td>Yoga Training Class</td>
+                        <td></td>
+                        <td></td>
+                        <td>Hector T. Daigle</td>
+                    </tr>
+
+                    <tr>
+                        <td>Advanced Training</td>
+                        <td></td>
+                        <td></td>
+                        <td>Bret D. Bowers</td>
+                    </tr>
+
+                </table>
+
+            </div>
+            </div>
+            <div class="container">
+
+                <table id="table2" class="table-section" border>
+
+                    <tr>
+                        <th>Fitness Class</th>
+                        <th></th>
+                        <th>2:00PM - 3:30PM</th>
+                        <th>William G. Stewart</th>
+                    </tr>
+
+                    <tr>
+                        <td>Muscle Training</td>
+                        <td></td>
+                        <td></td>
+                        <td>Paul D. Newman</td>
+                    </tr>
+
+                    <tr>
+                        <td>Body Building</td>
+                        <td>10:00AM - 11:30AM</td>
+                        <td></td>
+                        <td>Boyd C. Harris</td>
+                    </tr>
+
+                    <tr>
+                        <td>Yoga Training Class</td>
+                        <td></td>
+                        <td></td>
+                        <td>Hector T. Daigle</td>
+                    </tr>
+
+                    <tr>
+                        <td>Advanced Training</td>
+                        <td></td>
+                        <td></td>
+                        <td>Bret D. Bowers</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+            <div class="container">
+
+                
+                 <table id="table3" class="table-section" border>
+                    <tr>
+                        <th>Fitness Class</th>
+                        <th></th>
+                        <th></th>
+                        <th>William G. Stewart</th>
+                    </tr>
+
+                    <tr>
+                        <td>Muscle Training</td>
+                        <td></td>
+                        <td></td>
+                        <td>Paul D. Newman</td>
+                    </tr>
+
+                    <tr>
+                        <td>Body Building</td>
+                        <td></td>
+                        <td></td>
+                        <td>Boyd C. Harris</td>
+                    </tr>
+
+                    <tr>
+                        <td>Yoga Training Class</td>
+                        <td>10:00AM - 11:30AM</td>
+                        <td></td>
+                        <td>Hector T. Daigle</td>
+                    </tr>
+
+                    <tr>
+                        <td>Advanced Training</td>
+                        <td></td>
+                        <td>10:00AM - 11:30AM</td>
+                        <td>Bret D. Bowers</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+           
+            <div class="container">
+                
+                <table id="table4" class="table-section" border>
+
+                    <tr>
+                        <th>Fitness Class</th>
+                        <th></th>
+                        <th></th>
+                        <th>William G. Stewart</th>
+                    </tr>
+
+                    <tr>
+                        <td>Muscle Training</td>
+                        <td></td>
+                        <td>2:00PM - 3:30PM</td>
+                        <td>Paul D. Newman</td>
+                    </tr>
+
+                    <tr>
+                        <td>Body Building</td>
+                        <td></td>
+                        <td></td>
+                        <td>Boyd C. Harris</td>
+                    </tr>
+
+                    <tr>
+                        <td>Yoga Training Class</td>
+                        <td></td>
+                        <td></td>
+                        <td>Hector T. Daigle</td>
+                    </tr>
+
+                    <tr>
+                        <td>Advanced Training</td>
+                        <td>10:00AM - 11:30AM</td>
+                        <td></td>
+                        <td>Bret D. Bowers</td>
+                    </tr>
+
+                </table>
+
+            </div>
+            
+            <div class="container">
+               
+                <table id="table5" class="table-section" border>
+
+                    <tr>
+                        <th>Fitness Class</th>
+                        <th></th>
+                        <th></th>
+                        <th>William G. Stewart</th>
+                    </tr>
+
+                    <tr>
+                        <td>Muscle Training</td>
+                        <td>10:00AM - 11:30AM</td>
+                        <td></td>
+                        <td>Paul D. Newman</td>
+                    </tr>
+
+                    <tr>
+                        <td>Body Building</td>
+                        <td></td>
+                        <td></td>
+                        <td>Boyd C. Harris</td>
+                    </tr>
+
+                    <tr>
+                        <td>Yoga Training Class</td>
+                        <td></td>
+                        <td>2:00PM - 3:30PM</td>
+                        <td>Hector T. Daigle</td>
+                    </tr>
+
+                    <tr>
+                        <td>Advanced Training</td>
+                        <td></td>
+                        <td></td>
+                        <td>Bret D. Bowers</td>
+                    </tr>
+
+                </table>
+
+            </div>
+           
+            <script>
+                function showTable(id){
+
+    let tables = document.querySelectorAll(".table-section");
+
+    tables.forEach(function(table){
+        table.classList.remove("active");
+    });
+
+    document.getElementById(id).classList.add("active");
+
+}
+            </script>
+
+</section>
+
+<section class="section3 expert-section">
+
+    <div class="container">
+
+        <div class="choose2">
+
+            <h2>Expert <span> Trainers</span></h2>
+
+            <span class="wave">
+                ~~~
+            </span>
+
+            <p>
+                Nunc urna sem, laoreet ut metus id, aliquet consequat magna.<br>
+                Sed viverra ipsum dolor, ultricies fermentum massa consequat<br>
+                eu.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section-cards">
+
+    <div class="container">
+
+        <div class="cards">
+
+            <div class="card">
+
+                <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/first-trainer.jpg" alt="">
+
+                <span class="name">Strength Trainer</span>
+
+                <span class="titile">Bret D. Bowers</span>
+
+                <p>
+                    Bitters cliche tattooed 8-bit <br>
+                    distillery mustache. Keytar <br>
+                    succulents gluten-free vegan <br>
+                    church-key pour-over seitan <br>
+                    flannel.
+                </p>
+
+                <div class="icon2">
+
+                    <a href="">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-behance"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/second-trainer.jpg" alt="">
+
+                <span class="name">Strength Trainer</span>
+
+                <span class="titile">Bret D. Bowers</span>
+
+                <p>
+                    Bitters cliche tattooed 8-bit <br>
+                    distillery mustache. Keytar <br>
+                    succulents gluten-free vegan <br>
+                    church-key pour-over seitan <br>
+                    flannel.
+                </p>
+
+                <div class="icon2">
+
+                    <a href="">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-behance"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="card">
+
+                <img src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/third-trainer.jpg" alt="">
+
+                <span class="name">Strength Trainer</span>
+
+                <span class="titile">Bret D. Bowers</span>
+
+                <p>
+                    Bitters cliche tattooed 8-bit <br>
+                    distillery mustache. Keytar <br>
+                    succulents gluten-free vegan <br>
+                    church-key pour-over seitan <br>
+                    flannel.
+                </p>
+
+                <div class="icon2">
+
+                    <a href="">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-behance"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section-map">
+
+    <div class="map">
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14689.246746098514!2d-43.40374979654574!3d-23.012325330656036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9bdb695cd967b7%3A0x171cdd035a6a9d84!2sAv.%20L%C3%BAcio%20Costa%2C%20Rio%20de%20Janeiro%20-%20RJ%2C%20Brazil!5e0!3m2!1sen!2sso!4v1779115109103!5m2!1sen!2sso"
+            width="600"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+
+        </iframe>
+
+        <form>
+
+            <div class="inputs">
+
+                <div class="input-box">
+
+                    <input type="text" placeholder="Your Name*">
+
+                    <input type="email" placeholder="Your Email*">
+
+                </div>
+
+                <div class="input-box text-subject">
+
+                    <input type="text" placeholder="Subject">
+
+                </div>
+
+                <div class="input-box">
+
+                    <textarea placeholder="Message..."></textarea>
+
+                    <br>
+
+                    <button type="submit">Send Message</button>
+
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+<section class="section-footer">
+
+    <footer>
+        Copyright &copy; 2020 Training Studio - Designed by
+        <span>TemplateMo</span>
+    </footer>
+
+</section>
+   
+          
+
+</body>
+
+</html>
